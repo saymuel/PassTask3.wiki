@@ -30,6 +30,8 @@ Assets:
 - defeat sound effect
 - fly up sound effect
 - bird images
+- background image
+- medal image
 
 
 
