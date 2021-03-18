@@ -36,7 +36,9 @@ However, some people believe that not fully focusing on the game or
 focusing only on the bottom pipe helps you get a higher score
 
 
-
+## Game screens and flow
+**This is the Game screens and flow of this game
+[[/Game Screen Flow/Game Screen Flow.png]]
 
 
 
