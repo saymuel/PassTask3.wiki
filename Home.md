@@ -6,6 +6,7 @@ Welcome to the FlappyBird wiki!
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
+[[/profile/Poong.png | height = 100px]] 
 4. Voon Boon Yuan
 
 ## Overview of the gameplay
