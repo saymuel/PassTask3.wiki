@@ -4,9 +4,17 @@ Welcome to the FlappyBird wiki!
 
 ## Team Members:
 1. Samuel Liew Shann Yew
+
+[[/profile/download.jfif | height = 100px]] 
+
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
+
+[[/profile/Poong.png | height = 100px]] 
+
 4. Voon Boon Yuan
+
+[[/profile/profilepic.jpg | height = 100px]]
 
 ## Overview of the gameplay
 
@@ -24,11 +32,19 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 ## User Interaction
 
+[[flappybirdmainmenu.jpg | height = 300px]] 
+
+The picture above is the main menu of the game. By clicking the start, players start to play the game without letting the bird fell out from the screen or hit any objects.
+
+[[flappybirdgameover.jpg | height = 300px]] 
+
+The picture above shows the game over screen when players fail to let bird stay on the air and let the bird die from hitting any objects and fell out from the screen.
+To let the bird alive, players are required to keep tapping the screen to let the bird stay on the air.
 The bird will go up on every time the players tap the screen.
-When the players doesn't tap the screen, the bird will fall and die.
-The bird will die everytime when it touches any objects or fell out from the screen.
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
+
+
 
 ## GamePlay
 
