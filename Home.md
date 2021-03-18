@@ -8,7 +8,9 @@ Welcome to the FlappyBird wiki!
 3. Poong Hao Yuan
 
 [[/profile/Poong.png | height = 100px]] 
+
 4. Voon Boon Yuan
+
 [[/profile/profilepic.jpg | height = 100px]]
 
 ## Overview of the gameplay
