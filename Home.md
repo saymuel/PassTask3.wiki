@@ -30,6 +30,8 @@ The bird will die everytime when it touches any objects or fell out from the scr
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
 
+[[flappybirdmainmenu,jpg]]
+
 ## GamePlay
 
 **This is the picture showing the gameplay of the game flappybird**
@@ -71,7 +73,7 @@ and a platinum medal from forty points
 - Dont be over confident 
 - Chill and click the screen
 
-### Assets:
+## Assets:
 - defeat sound effect
 - fly up sound effect
 - bird images
