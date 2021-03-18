@@ -17,6 +17,17 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 [[/images/Flappy_Bird_icon.png]]
 
+UI tasks:
+When the players tap the screen, the brid will go up one every time the players tap the screen.
+When the players doesn't tap the screen, the bird will fall and die because it fell out from the screen.
+The bird will die everytime when it touches any objects or fell out from the screen.
+Every time players tap the screen, the bird will pop out a sound effect.
+Every time the bird hit any objects, the bird will die and pop out a sound effect.
+
+Assests:
+- defeat sound effect
+- fly up sound effect
+
 
 
 
