@@ -26,7 +26,7 @@ Team Members:
 ## GamePlay
 
 **This is the picture showing the gameplay of the game flappybird**
-[[/pictures/Flappy_Bird_gameplay]]
+[[/pictures/Flappy_Bird_gameplay.png]]
 
 ### How the game work
 Flappy Bird is a game where you tap the screen to make the bird fly. 
