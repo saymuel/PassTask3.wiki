@@ -18,7 +18,7 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 [[/images/Flappy_Bird_icon.png]]
 
-**Interaction**
+## Interaction
 
 The bird will go up on every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die.
