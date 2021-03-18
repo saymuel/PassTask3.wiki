@@ -71,7 +71,7 @@ and a platinum medal from forty points
 - Dont be over confident 
 - Chill and click the screen
 
-### Assets:
+## Assets:
 - defeat sound effect
 - fly up sound effect
 - bird images
