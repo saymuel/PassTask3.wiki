@@ -6,9 +6,14 @@ Welcome to the FlappyBird wiki!
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
+<<<<<<< HEAD
 4. Voon Boon Yuan 
 
 [[/profilepic/profilepic.jpg]]
+=======
+[[/profile/Poong.png | height = 100px]] 
+4. Voon Boon Yuan
+>>>>>>> 3779f8029661524bf9e4b497194bc8a1933ffdc5
 
 ## Overview of the gameplay
 
@@ -26,13 +31,14 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 ## User Interaction
 
+[[flappybirdmainmenu.jpg | height = 300px]]
 The bird will go up on every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die.
 The bird will die everytime when it touches any objects or fell out from the screen.
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
 
-[[flappybirdmainmenu,jpg]]
+
 
 ## GamePlay
 
