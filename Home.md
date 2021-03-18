@@ -2,7 +2,7 @@ Welcome to the FlappyBird wiki!
 
 # Game : FlappyBird
 
-**Team Members:**
+## Team Members:
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
