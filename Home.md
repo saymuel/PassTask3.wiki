@@ -24,13 +24,14 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 ## User Interaction
 
+[[flappybirdmainmenu.jpg | height = 300px]]
 The bird will go up on every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die.
 The bird will die everytime when it touches any objects or fell out from the screen.
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
 
-[[flappybirdmainmenu.jpg | height = 100px]]
+
 
 ## GamePlay
 
