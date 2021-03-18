@@ -2,13 +2,14 @@ Welcome to the FlappyBird wiki!
 
 Game : FlappyBird
 
-Team Members:
+**Team Members:**
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
 4. Voon Boon Yuan
 
-Overview of the gameplay:
+**Overview of the gameplay**
+
 **FlappyBird** is a mobile game developed by Vietnamese video game artist and programmer 
 Dong Nguyen (Vietnamese: Nguyễn Hà Đông), under his game development company dotGears.[1] 
 The game is a side-scroller where the player controls a bird, attempting to fly between 
