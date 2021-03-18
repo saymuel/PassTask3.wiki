@@ -9,7 +9,7 @@ Welcome to the FlappyBird wiki!
 
 2. Johnson Chong Zhe Rui
 
-[[corgi.jpg]]
+[[corgi.jpg | height = 100px]]
 
 3. Poong Hao Yuan
 
