@@ -55,7 +55,7 @@ Assests:
 
 **This is the picture showing the gameplay of the game flappybird**
 
-[[/pictures/Flappy_Bird_gameplay.png | height = 100px]]
+[[/pictures/Flappy_Bird_gameplay.png | height = 500px]]
 
 ### How the game work
 Flappy Bird is a game where you tap the screen to make the bird fly. 
@@ -80,7 +80,7 @@ a silver medal from twenty points,
 a gold medal from thirty points, 
 and a platinum medal from forty points
 
-[[/pictures/medals.jpg]]
+[[/pictures/medals.jpg | height = 500px]]
 
 **Rules** 
 - Your bird gains downward speed as it falls, but will always flap up by the same height–just enough to stay between the two pipes.
