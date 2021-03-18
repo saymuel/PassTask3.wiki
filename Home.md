@@ -13,7 +13,7 @@ Welcome to the FlappyBird wiki!
 =======
 [[/profile/Poong.png | height = 100px]] 
 4. Voon Boon Yuan
->>>>>>> 3779f8029661524bf9e4b497194bc8a1933ffdc5
+[[/profile/profilepic.jpg | height = 100px]]
 
 ## Overview of the gameplay
 
