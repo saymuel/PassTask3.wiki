@@ -80,9 +80,5 @@ and a platinum medal from forty points
 
 
 ## Game screens and flow
-**This is the Game screens and flow of this game
+**This is the Game screens and flow of this game**
 [[/Game Screen Flow/Game Screen Flow.png]]
-
-
-
->>>>>>> 850898522ee74ab492db384bb6e7736888553a4c
