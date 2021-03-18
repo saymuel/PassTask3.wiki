@@ -5,9 +5,12 @@ Welcome to the FlappyBird wiki!
 ## Team Members:
 1. Samuel Liew Shann Yew
 
-[[/profile/download.jfif | height = 100px | width = 100px]] 
+[[/profile/download.jfif | height = 100px]] 
 
 2. Johnson Chong Zhe Rui
+
+[[corgi.jpg]]
+
 3. Poong Hao Yuan
 
 [[/profile/Poong.png | height = 100px]] 
