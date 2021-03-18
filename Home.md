@@ -65,7 +65,13 @@ a silver medal from twenty points,
 a gold medal from thirty points, 
 and a platinum medal from forty points
 
-[[/pictures/medals.jpeg]]
+[[/pictures/medals.jpg]]
+
+Rules 
+- Your bird gains downward speed as it falls, but will always flap up by the same height–just enough to stay between the two pipes.
+- Your bird’s horizontal speed remains constant.
+- The pipes through which your bird flies appear at varying heights, but always have the same vertical clearance and horizontal distance between them.
+
 
 
 
