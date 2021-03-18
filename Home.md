@@ -1,6 +1,6 @@
 Welcome to the FlappyBird wiki!
 
-Game : FlappyBird
+**Game : FlappyBird**
 
 **Team Members:**
 1. Samuel Liew Shann Yew
@@ -18,40 +18,17 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 [[/images/Flappy_Bird_icon.png]]
 
-## Interaction
+## Game screens and flow
+**This is the Game screens and flow of this game**
+[[/Game Screen Flow/Game Screen Flow.png]]
+
+## User Interaction
 
 The bird will go up on every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die.
 The bird will die everytime when it touches any objects or fell out from the screen.
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
-
-Assets:
-- defeat sound effect
-- fly up sound effect
-- bird images
-- background image
-- medal image
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## GamePlay
 
@@ -94,8 +71,9 @@ and a platinum medal from forty points
 - Dont be over confident 
 - Chill and click the screen
 
-
-
-## Game screens and flow
-**This is the Game screens and flow of this game**
-[[/Game Screen Flow/Game Screen Flow.png]]
+**Assets:**
+- defeat sound effect
+- fly up sound effect
+- bird images
+- background image
+- medal image
