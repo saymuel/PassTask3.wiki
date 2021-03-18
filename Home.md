@@ -6,11 +6,7 @@ Welcome to the FlappyBird wiki!
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
-<<<<<<< HEAD
-4. Voon Boon Yuan 
 
-[[/profilepic/profilepic.jpg]]
-=======
 [[/profile/Poong.png | height = 100px]] 
 4. Voon Boon Yuan
 [[/profile/profilepic.jpg | height = 100px]]
