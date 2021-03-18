@@ -1,2 +1,2 @@
-Welcome to the PassTask3 wiki!
+Welcome to the FlappyBird wiki!
 
