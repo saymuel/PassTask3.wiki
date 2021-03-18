@@ -27,6 +27,7 @@ Every time the bird hit any objects, the bird will die and pop out a sound effec
 Assests:
 - defeat sound effect
 - fly up sound effect
+- bird images
 
 
 
