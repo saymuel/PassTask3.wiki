@@ -23,6 +23,10 @@ Team Members:
 
 
 
+##GamePlay
+
+**This is the picture showing the gameplay of the game flappybird**
+[[pictures/Flappy_Bird_gameplay]]
 
 
 
