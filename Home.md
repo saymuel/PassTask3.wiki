@@ -35,6 +35,24 @@ your bird falls and you restart the game.
 However, some people believe that not fully focusing on the game or 
 focusing only on the bottom pipe helps you get a higher score
 
+### Easter Egg 
+According to a 1 1/2 minute long YouTube video posted by pipocaVFX on February 15, 2014, 
+when you reach the score 999 in Flappy Bird, the game proves to be far harder and complex than it seems at first. 
+In the video, the pipes form a maze and begin to move up and down on their own. 
+The bird then approaches several piranha plants (from the mario series) before reaching the Final Boss, 
+the video game character Mario. The player is forced to jump several times to dodge the bullets thrown by the Mario,
+ but unfortunately dies in the end. This video is considered to be a cleverly modded version of the original game due to 
+its complex and amusing visual effects, quite the opposite of Dong Nguyen's pixelated and simple mobile game.
+
+### Medal
+During the game over screen, the player is awarded a 
+bronze medal if they reached ten or more points, 
+a silver medal from twenty points, 
+a gold medal from thirty points, 
+and a platinum medal from forty points
+
+[[/pictures/medals.jpeg]]
+
 
 
 
