@@ -1,8 +1,33 @@
 Welcome to the FlappyBird wiki!
 
+Game : FlappyBird
+
 Team Members:
 1. Samuel Liew Shann Yew
-2. Voon Boon Yuan
+2. Johnson Chong Zhe Rui
+3. Poong Hao Yuan
+4. Voon Boon Yuan
+
+Overview of the gameplay:
+**FlappyBird** is a mobile game developed by Vietnamese video game artist and programmer 
+Dong Nguyen (Vietnamese: Nguyễn Hà Đông), under his game development company dotGears.[1] 
+The game is a side-scroller where the player controls a bird, attempting to fly between 
+columns of green pipes without hitting them. Nguyen created the game over the period of 
+several days, using a bird protagonist that he had designed for a cancelled game in 2012.
+
+[[/images/Flappy_Bird_icon.png]]
+
+UI tasks:
+When the players tap the screen, the brid will go up one every time the players tap the screen.
+When the players doesn't tap the screen, the bird will fall and die because it fell out from the screen.
+The bird will die everytime when it touches any objects or fell out from the screen.
+Every time players tap the screen, the bird will pop out a sound effect.
+Every time the bird hit any objects, the bird will die and pop out a sound effect.
+
+Assests:
+- defeat sound effect
+- fly up sound effect
+
 
 
 
@@ -26,7 +51,7 @@ Team Members:
 ## GamePlay
 
 **This is the picture showing the gameplay of the game flappybird**
-[[/pictures/Flappy_Bird_gameplay]]
+[[/pictures/Flappy_Bird_gameplay.png]]
 
 ### How the game work
 Flappy Bird is a game where you tap the screen to make the bird fly. 
@@ -35,6 +60,24 @@ your bird falls and you restart the game.
 However, some people believe that not fully focusing on the game or 
 focusing only on the bottom pipe helps you get a higher score
 
+### Easter Egg 
+According to a 1 1/2 minute long YouTube video posted by pipocaVFX on February 15, 2014, 
+when you reach the score 999 in Flappy Bird, the game proves to be far harder and complex than it seems at first. 
+In the video, the pipes form a maze and begin to move up and down on their own. 
+The bird then approaches several piranha plants (from the mario series) before reaching the Final Boss, 
+the video game character Mario. The player is forced to jump several times to dodge the bullets thrown by the Mario,
+ but unfortunately dies in the end. This video is considered to be a cleverly modded version of the original game due to 
+its complex and amusing visual effects, quite the opposite of Dong Nguyen's pixelated and simple mobile game.
+
+### Medal
+During the game over screen, the player is awarded a 
+bronze medal if they reached ten or more points, 
+a silver medal from twenty points, 
+a gold medal from thirty points, 
+and a platinum medal from forty points
+
+[[/pictures/medals.jpeg]]
+
 
 ## Game screens and flow
 **This is the Game screens and flow of this game
@@ -42,3 +85,4 @@ focusing only on the bottom pipe helps you get a higher score
 
 
 
+>>>>>>> 850898522ee74ab492db384bb6e7736888553a4c
