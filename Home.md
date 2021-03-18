@@ -1,14 +1,15 @@
 Welcome to the FlappyBird wiki!
 
-Game : FlappyBird
+# Game : FlappyBird
 
-Team Members:
+## Team Members:
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
 4. Voon Boon Yuan
 
-Overview of the gameplay:
+## Overview of the gameplay
+
 **FlappyBird** is a mobile game developed by Vietnamese video game artist and programmer 
 Dong Nguyen (Vietnamese: Nguyễn Hà Đông), under his game development company dotGears.[1] 
 The game is a side-scroller where the player controls a bird, attempting to fly between 
@@ -17,41 +18,23 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 [[/images/Flappy_Bird_icon.png]]
 
-UI tasks:
-When the players tap the screen, the brid will go up one every time the players tap the screen.
-When the players doesn't tap the screen, the bird will fall and die because it fell out from the screen.
+## Game screens and flow
+**This is the Game screens and flow of this game**
+[[/Game Screen Flow/Game Screen Flow.png]]
+
+## User Interaction
+
+The bird will go up on every time the players tap the screen.
+When the players doesn't tap the screen, the bird will fall and die.
 The bird will die everytime when it touches any objects or fell out from the screen.
 Every time players tap the screen, the bird will pop out a sound effect.
 Every time the bird hit any objects, the bird will die and pop out a sound effect.
 
-Assests:
-- defeat sound effect
-- fly up sound effect
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## GamePlay
 
 **This is the picture showing the gameplay of the game flappybird**
-[[/pictures/Flappy_Bird_gameplay.png]]
+
+[[/pictures/Flappy_Bird_gameplay.png | height = 500px]]
 
 ### How the game work
 Flappy Bird is a game where you tap the screen to make the bird fly. 
@@ -76,11 +59,21 @@ a silver medal from twenty points,
 a gold medal from thirty points, 
 and a platinum medal from forty points
 
-[[/pictures/medals.jpeg]]
+[[/pictures/medals.jpg | height = 500px]]
 
+**Rules** 
+- Your bird gains downward speed as it falls, but will always flap up by the same height–just enough to stay between the two pipes.
+- Your bird’s horizontal speed remains constant.
+- The pipes through which your bird flies appear at varying heights, but always have the same vertical clearance and horizontal distance between them.
 
+**Tips To Play The Game**
+- Dont be frustrated when you fail
+- Dont be over confident 
+- Chill and click the screen
 
-
-
-
->>>>>>> 850898522ee74ab492db384bb6e7736888553a4c
+## Assets:
+- defeat sound effect
+- fly up sound effect
+- bird images
+- background image
+- medal image
