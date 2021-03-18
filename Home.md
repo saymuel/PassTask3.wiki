@@ -2,13 +2,14 @@ Welcome to the FlappyBird wiki!
 
 Game : FlappyBird
 
-Team Members:
+**Team Members:**
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
 4. Voon Boon Yuan
 
-Overview of the gameplay:
+**Overview of the gameplay**
+
 **FlappyBird** is a mobile game developed by Vietnamese video game artist and programmer 
 Dong Nguyen (Vietnamese: Nguyễn Hà Đông), under his game development company dotGears.[1] 
 The game is a side-scroller where the player controls a bird, attempting to fly between 
@@ -27,6 +28,7 @@ Every time the bird hit any objects, the bird will die and pop out a sound effec
 Assests:
 - defeat sound effect
 - fly up sound effect
+- bird images
 
 
 
@@ -76,7 +78,13 @@ a silver medal from twenty points,
 a gold medal from thirty points, 
 and a platinum medal from forty points
 
-[[/pictures/medals.jpeg]]
+[[/pictures/medals.jpg]]
+
+Rules 
+- Your bird gains downward speed as it falls, but will always flap up by the same height–just enough to stay between the two pipes.
+- Your bird’s horizontal speed remains constant.
+- The pipes through which your bird flies appear at varying heights, but always have the same vertical clearance and horizontal distance between them.
+
 
 
 ## Game screens and flow
