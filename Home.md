@@ -30,8 +30,11 @@ several days, using a bird protagonist that he had designed for a cancelled game
 ## User Interaction
 
 [[flappybirdmainmenu.jpg | height = 300px]]
+
 The picture above is the main menu of the game. By clicking the start, players start to play the game without letting the bird fell out from the screen or hit any objects.
+
 [[flappybirdgameover.jpg | height = 300px]]
+
 the picture above shows the game over screen when players fail to let bird stay on the air and let the bird die from hitting any objects and fell out from the screen.
 The bird will go up on every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die.
