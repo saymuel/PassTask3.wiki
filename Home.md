@@ -2,13 +2,14 @@ Welcome to the FlappyBird wiki!
 
 Game : FlappyBird
 
-Team Members:
+**Team Members:**
 1. Samuel Liew Shann Yew
 2. Johnson Chong Zhe Rui
 3. Poong Hao Yuan
 4. Voon Boon Yuan
 
-Overview of the gameplay:
+**Overview of the gameplay**
+
 **FlappyBird** is a mobile game developed by Vietnamese video game artist and programmer 
 Dong Nguyen (Vietnamese: Nguyễn Hà Đông), under his game development company dotGears.[1] 
 The game is a side-scroller where the player controls a bird, attempting to fly between 
@@ -17,7 +18,8 @@ several days, using a bird protagonist that he had designed for a cancelled game
 
 [[/images/Flappy_Bird_icon.png]]
 
-UI tasks:
+**UI Task**
+
 When the players tap the screen, the brid will go up one every time the players tap the screen.
 When the players doesn't tap the screen, the bird will fall and die because it fell out from the screen.
 The bird will die everytime when it touches any objects or fell out from the screen.
@@ -93,9 +95,5 @@ and a platinum medal from forty points
 
 
 ## Game screens and flow
-**This is the Game screens and flow of this game
+**This is the Game screens and flow of this game**
 [[/Game Screen Flow/Game Screen Flow.png]]
-
-
-
->>>>>>> 850898522ee74ab492db384bb6e7736888553a4c
